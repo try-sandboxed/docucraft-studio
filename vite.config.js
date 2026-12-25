@@ -14,6 +14,7 @@ export default defineConfig({
           pdflib: ['pdf-lib'],
           jszip: ['jszip'],
           tesseract: ['tesseract.js'],
+          converter: ['mammoth', 'xlsx'],
         },
       },
     },

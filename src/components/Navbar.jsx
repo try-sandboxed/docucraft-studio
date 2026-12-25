@@ -1,5 +1,6 @@
 import React from 'react';
 import {
+  ArrowRightLeft,
   Droplets,
   FilePenLine,
   Layers,
@@ -11,6 +12,7 @@ import {
 
 const NAV_TABS = [
   { id: 'editor', label: 'Edit', icon: FilePenLine },
+  { id: 'convert', label: 'Convert', icon: ArrowRightLeft },
   { id: 'merge', label: 'Merge', icon: Merge },
   { id: 'split', label: 'Split', icon: Scissors },
   { id: 'watermark', label: 'Watermark', icon: Droplets },

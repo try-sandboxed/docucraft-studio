@@ -6,6 +6,7 @@ import MergeView from './components/MergeView';
 import SplitView from './components/SplitView';
 import WatermarkView from './components/WatermarkView';
 import CompressView from './components/CompressView';
+import ConvertView from './components/ConvertView';
 
 export default function App() {
   const [activeTool, setActiveTool] = useState(null);
@@ -45,6 +46,7 @@ export default function App() {
       {activeTool === 'split' && <SplitView />}
       {activeTool === 'watermark' && <WatermarkView />}
       {activeTool === 'compress' && <CompressView />}
+      {activeTool === 'convert' && <ConvertView />}
     </div>
   );
 }

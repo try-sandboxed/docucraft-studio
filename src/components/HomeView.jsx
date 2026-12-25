@@ -1,5 +1,6 @@
 import React from 'react';
 import {
+  ArrowRightLeft,
   ArrowUpRight,
   Droplets,
   FilePenLine,
@@ -21,6 +22,15 @@ const UTILITIES = [
       'Edit native or scanned JPG PDFs in place with matched fonts, paper blending, redaction, signatures, and page controls.',
     icon: FilePenLine,
     chip: 'bg-studio-500/15 text-studio-700',
+  },
+  {
+    id: 'convert',
+    name: 'Convert All Formats',
+    tag: 'Word / Excel / Img ⇄ PDF',
+    description:
+      'Convert Word (.docx), Excel (.xlsx/.csv), Images, HTML & Text to PDF — or export PDFs to Word, Excel, PNG/JPG, and Text.',
+    icon: ArrowRightLeft,
+    chip: 'bg-emerald-500/15 text-emerald-700',
   },
   {
     id: 'merge',

@@ -8,6 +8,7 @@ import {
   Minimize2,
   Scissors,
   ShieldCheck,
+  Users,
 } from 'lucide-react';
 
 const NAV_TABS = [
@@ -19,7 +20,7 @@ const NAV_TABS = [
   { id: 'compress', label: 'Compress', icon: Minimize2 },
 ];
 
-export default function Navbar({ activeTool, onSelectTool, onGoHome }) {
+export default function Navbar({ activeTool, onSelectTool, onGoHome, visitorCount }) {
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-800 bg-zinc-950 text-zinc-100">
       <div className="mx-auto flex h-14 max-w-[1640px] items-center justify-between gap-3 px-3 sm:px-6">
@@ -66,10 +67,21 @@ export default function Navbar({ activeTool, onSelectTool, onGoHome }) {
           })}
         </nav>
 
-        <div className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-medium text-emerald-300 sm:px-3 sm:text-xs">
-          <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-emerald-400" />
-          <span className="hidden lg:inline">100% Private — Files never leave your device</span>
-          <span className="lg:hidden">100% Private</span>
+        <div className="flex shrink-0 items-center gap-2">
+          {visitorCount !== null && (
+            <div
+              title="Total website visitors"
+              className="hidden items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-2.5 py-1 text-[11px] font-semibold text-zinc-300 sm:inline-flex"
+            >
+              <Users className="h-3.5 w-3.5 text-studio-400" />
+              <span>{visitorCount.toLocaleString()}</span>
+            </div>
+          )}
+          <div className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-medium text-emerald-300 sm:px-3 sm:text-xs">
+            <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-emerald-400" />
+            <span className="hidden xl:inline">100% Private — Files never leave your device</span>
+            <span className="xl:hidden">100% Private</span>
+          </div>
         </div>
       </div>
     </header>

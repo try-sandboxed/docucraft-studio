@@ -10,6 +10,7 @@ import {
   ScanText,
   Scissors,
   Sparkles,
+  Users,
 } from 'lucide-react';
 import DropZone from './DropZone';
 
@@ -66,7 +67,7 @@ const UTILITIES = [
   },
 ];
 
-export default function HomeView({ onSelectTool, onQuickOpenEditor }) {
+export default function HomeView({ onSelectTool, onQuickOpenEditor, visitorCount }) {
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
       {/* Split Hero Card */}
@@ -147,6 +148,15 @@ export default function HomeView({ onSelectTool, onQuickOpenEditor }) {
           ))}
         </div>
       </section>
+
+      {/* Footer with live visitor counter */}
+      <footer className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200/80 pt-5 text-xs text-zinc-500">
+        <span>DocuCraft Studio &bull; Lifetime free, 100% client-side PDF toolkit</span>
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 font-semibold text-zinc-700 shadow-sm">
+          <Users className="h-3.5 w-3.5 text-studio-600" />
+          {visitorCount !== null ? `${visitorCount.toLocaleString()} total visitors` : 'Counting visitors...'}
+        </span>
+      </footer>
     </main>
   );
 }

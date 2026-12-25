@@ -34,18 +34,6 @@ npm run build
 
 This generates static files in `dist/` ready for $0 hosting.
 
-## Free Static Deployment
-
-### Cloudflare Pages
-1. Push this folder to a GitHub repository.
-2. Go to Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-3. Set Build command to `npm run build` and Build output directory to `dist`.
-
-### GitHub Pages
-A ready-to-use GitHub Actions workflow is included in `.github/workflows/deploy.yml`.
-1. Push to the `main` branch on GitHub.
-2. In repository **Settings → Pages**, set Source to **GitHub Actions**.
-
 ## Manual Testing Checklist
 
 1. **Seamless Text Editing:** Open a native PDF, click existing text, edit a word, and confirm the matched font, ink color, and paper background look identical both on screen and in the downloaded `-edited.pdf`.
